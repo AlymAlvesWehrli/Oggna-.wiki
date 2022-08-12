@@ -1,0 +1,1 @@
+Oggna é uma plataforma de vídeos sem poluição visual e sem ecesso de anúncios.
